@@ -4,13 +4,13 @@ A pixel-faithful, fully responsive landing page clone of [enterprise.accredian.c
 
 ---
 
-## 🚀 Live Demo
+##  Live Demo
 
-> **Vercel URL:** _(add after deployment)_
+> **Vercel URL:** _(https://accredian-enterprise-second.vercel.app/)_
 
 ---
 
-## 📦 Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -23,7 +23,7 @@ A pixel-faithful, fully responsive landing page clone of [enterprise.accredian.c
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 accredian-enterprise/
@@ -53,7 +53,7 @@ accredian-enterprise/
 
 ---
 
-## ⚙️ Setup Instructions
+##  Setup Instructions
 
 ### Prerequisites
 - Node.js 18+
@@ -85,7 +85,7 @@ npm start
 
 ---
 
-## 🌐 Deploying to Vercel
+##  Deploying to Vercel
 
 ```bash
 # Install Vercel CLI
@@ -102,7 +102,7 @@ Or connect your GitHub repo directly at [vercel.com](https://vercel.com) for aut
 
 ---
 
-## 📡 API Reference
+##  API Reference
 
 ### `POST /api/leads`
 Captures a lead from the contact form.
@@ -133,7 +133,7 @@ Returns all captured leads (for debug/admin use — protect with auth in product
 
 ---
 
-## 🏗️ Approach Taken
+##  Approach Taken
 
 1. **Reference Analysis** — Fetched and analyzed the live enterprise.accredian.com site to identify all sections, content hierarchy, and key features.
 2. **Component Architecture** — Built each page section as an independent, reusable React component with clear separation of concerns.
@@ -156,7 +156,7 @@ Returns all captured leads (for debug/admin use — protect with auth in product
 
 ---
 
-## 🤖 AI Usage Explanation
+##  AI Usage Explanation
 
 AI tools (Claude) were used during development in the following ways:
 
@@ -177,7 +177,7 @@ AI tools (Claude) were used during development in the following ways:
 
 ---
 
-## 🔮 Improvements With More Time
+##  Improvements With More Time
 
 1. **Real Database** — Swap in-memory leads store for a PostgreSQL/MongoDB database (e.g., Prisma + PlanetScale or MongoDB Atlas).
 2. **Email Notifications** — Send confirmation email to the lead and alert to the sales team via Resend or Nodemailer.
@@ -192,6 +192,6 @@ AI tools (Claude) were used during development in the following ways:
 
 ---
 
-## 📄 License
+##  License
 
 This project is a portfolio/assignment submission and is not affiliated with or endorsed by Accredian (FullStack Education Pvt. Ltd.).
